@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "module": "metric-query",
+  "rules": [
+    {
+      "rule_id": "R001",
+      "category": "filter",
+      "title": "月份与组织筛选取交集",
+      "trigger": "同时选择月份与组织下拉项并触发查询",
+      "expected": "列表仅返回同时满足 month 与 org 条件的指标行，并更新总条数",
+      "status": "observed",
+      "evidence_ids": ["E01"],
+      "gap_note": "",
+      "confirmed": true,
+      "confirmed_by": "示例确认人"
+    },
+    {
+      "rule_id": "R002",
+      "category": "detail",
+      "title": "点击列表行展示对应 ID 详情",
+      "trigger": "点击表格任意数据行",
+      "expected": "右侧详情面板展示的 metric_id 与所点击行完全一致，并补充 formula_note 字段",
+      "status": "observed",
+      "evidence_ids": ["E02"],
+      "gap_note": "",
+      "confirmed": true,
+      "confirmed_by": "示例确认人"
+    },
+    {
+      "rule_id": "R003",
+      "category": "aggregation",
+      "title": "汇总口径是否包含已归档指标",
+      "trigger": "查看顶部汇总值",
+      "expected": "疑似排除历史归档状态记录，但无直接筛选证据",
+      "status": "inferred",
+      "evidence_ids": [],
+      "gap_note": "仅凭默认列表无法区分服务端是否过滤归档状态",
+      "confirmed": false,
+      "confirmed_by": ""
+    },
+    {
+      "rule_id": "R004",
+      "category": "permission",
+      "title": "非 viewer 角色的行级数据裁剪规则",
+      "trigger": "不同部门账号登录查询",
+      "expected": "未知，当前仅以单一 viewer 账号采证",
+      "status": "unknown",
+      "evidence_ids": [],
+      "gap_note": "缺少其他角色测试账号",
+      "confirmed": false,
+      "confirmed_by": ""
+    }
+  ]
+}

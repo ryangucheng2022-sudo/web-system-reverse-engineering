@@ -1,0 +1,26 @@
+{
+  "evidence_id": "E01",
+  "method": "GET",
+  "path_template": "/api/metrics",
+  "query_keys": ["month", "org", "page", "pageSize"],
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "total": "number",
+      "items": {
+        "type": "array",
+        "length_bucket": "1-10",
+        "item_schema": {
+          "type": "object",
+          "properties": {
+            "metric_id": "string",
+            "metric_name": "string",
+            "org": "string",
+            "month": "string",
+            "actual_value": "number"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "evidence_id": "E01",
+  "route_template": "/metrics",
+  "title": "指标台账查询",
+  "filters": [
+    {"name": "month", "type": "select"},
+    {"name": "org", "type": "select"}
+  ],
+  "table_columns": ["metric_id", "metric_name", "org", "month", "actual_value"],
+  "row_count_observed": 2,
+  "empty_state_visible": false
+}

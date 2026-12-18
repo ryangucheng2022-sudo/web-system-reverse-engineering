@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "module": "<module-id>",
+  "rules": [
+    {
+      "rule_id": "R001",
+      "category": "filter | detail | aggregation | error_state | permission",
+      "title": "<一句话规则标题>",
+      "trigger": "<触发条件>",
+      "expected": "<预期结果>",
+      "status": "observed",
+      "evidence_ids": ["E01"],
+      "gap_note": "",
+      "confirmed": true,
+      "confirmed_by": "<确认人>"
+    },
+    {
+      "rule_id": "R002",
+      "category": "permission",
+      "title": "<未确认规则示例>",
+      "trigger": "<触发条件>",
+      "expected": "<待确认预期>",
+      "status": "unknown",
+      "evidence_ids": [],
+      "gap_note": "<证据缺口说明>",
+      "confirmed": false,
+      "confirmed_by": ""
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "evidence_id": "E02",
+  "route_template": "/metrics/:id",
+  "panel_title": "指标详情",
+  "fields": ["metric_id", "metric_name", "org", "month", "actual_value", "formula_note", "owner_role"]
+}

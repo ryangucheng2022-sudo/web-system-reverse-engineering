@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "module": "<module-id>",
+  "captured_with": "playwright-readonly-guard/0.1.0",
+  "evidences": [
+    {
+      "evidence_id": "E01",
+      "scenario": "<场景描述>",
+      "steps": [
+        "<步骤 1>",
+        "<步骤 2>"
+      ],
+      "route_template": "/<module>",
+      "role": "<role>",
+      "captured_at": "2026-01-01T00:00:00Z",
+      "fixture_version": "live-observed-v1",
+      "sanitized_artifacts": [
+        "ui-snapshots/E01-example.json",
+        "api-skeletons/E01-example-api.json"
+      ]
+    }
+  ]
+}

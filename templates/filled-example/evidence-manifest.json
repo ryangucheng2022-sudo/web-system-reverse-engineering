@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "module": "metric-query",
+  "captured_with": "playwright-readonly-guard/0.1.0",
+  "evidences": [
+    {
+      "evidence_id": "E01",
+      "scenario": "指标列表按月份与组织筛选",
+      "steps": [
+        "打开 /metrics 页面",
+        "选择月份 2026-10 与组织 ORG_A",
+        "等待列表行数稳定后采集 DOM 摘要与 API 骨架"
+      ],
+      "route_template": "/metrics",
+      "role": "viewer",
+      "captured_at": "2026-12-07T01:00:00Z",
+      "fixture_version": "synthetic-v1",
+      "sanitized_artifacts": [
+        "ui-snapshots/E01-list.json",
+        "api-skeletons/E01-list-api.json"
+      ]
+    },
+    {
+      "evidence_id": "E02",
+      "scenario": "点击列表行查看指标详情",
+      "steps": [
+        "在 E01 筛选结果中点击第一行 ID=M001",
+        "等待详情面板标题与明细字段渲染完成"
+      ],
+      "route_template": "/metrics/:id",
+      "role": "viewer",
+      "captured_at": "2026-12-07T01:01:00Z",
+      "fixture_version": "synthetic-v1",
+      "sanitized_artifacts": [
+        "ui-snapshots/E02-detail.json"
+      ]
+    }
+  ]
+}
